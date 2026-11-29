@@ -14,7 +14,7 @@ public:
         if (head == NULL || head->next == NULL) {
             return;
         }
-        // Step 1: Find middle of linked list
+
         ListNode* slow = head;
         ListNode* fast = head;
 
@@ -22,7 +22,7 @@ public:
             slow = slow->next;
             fast = fast->next->next;
         }
-        // Step 2: Reverse second half
+
         ListNode* second = slow->next;
         slow->next = NULL;
 
@@ -35,7 +35,7 @@ public:
             prev = curr;
             curr = nextNode;
         }
-        // Step 3: Merge two halves
+        
         ListNode* first = head;
         second = prev;
 
